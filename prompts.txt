@@ -1,0 +1,11 @@
+PROMPT 1
+Explique o que é recursão.
+
+PROMPT 2
+Explique o conceito de recursão para uma turma de primeiro semestre de Ciência da Computação. Considere que os alunos já conhecem funções e estruturas condicionais. Utilize linguagem simples, forneça exemplos e organize a resposta em texto corrido.
+
+PROMPT 3
+Gere um programa em Python que leia um número inteiro e informe se ele é primo.
+
+PROMPT 4
+Gere um programa em Python para verificar se um número inteiro é primo. O código deve conter comentários explicativos, tratamento de erros para entradas inválidas, exemplos de entrada e saída e uma explicação passo a passo do algoritmo.
